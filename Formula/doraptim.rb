@@ -25,7 +25,7 @@ class Doraptim < Formula
 
   def install
     bin.install "doraptim"
-    doc.install "README.md", "LICENSE", "LICENSE-MIT", "NOTICE", "TERMS-OF-USE.md", "TERMS-OF-USE.id.md"
+    doc.install "LICENSE", "LICENSE-MIT", "NOTICE", "TERMS-OF-USE.md", "TERMS-OF-USE.id.md"
   end
 
   def caveats
