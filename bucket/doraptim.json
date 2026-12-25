@@ -1,5 +1,5 @@
 {
-    "version": "0.1.1",
+    "version": "0.1.2",
     "description": "Download manager engine for the DoRaptim browser extension",
     "homepage": "https://doraptim.com",
     "license": {
@@ -8,9 +8,9 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/TenkuryuCode/doraptim-releases/releases/download/v0.1.1/doraptim-0.1.1-x86_64-pc-windows-msvc.zip",
-            "hash": "9a84f442239be43819b79b84fd61e87840f99fb67ec8ff9ba5d7ba4ba213bff2",
-            "extract_dir": "doraptim-0.1.1-x86_64-pc-windows-msvc"
+            "url": "https://github.com/TenkuryuCode/doraptim-releases/releases/download/v0.1.2/doraptim-0.1.2-x86_64-pc-windows-msvc.zip",
+            "hash": "bf5a3962f7690d459b1f926e64845004c132260b9a1b533201964d11a8df5b2e",
+            "extract_dir": "doraptim-0.1.2-x86_64-pc-windows-msvc"
         }
     },
     "bin": "doraptim.exe",
