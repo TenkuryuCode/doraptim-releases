@@ -283,8 +283,6 @@ esac
         printf '  "notes": %s,\n' "$notes_json"
     fi
     printf '  "protocol": 2,\n'
-    printf '  "min_extension": "%s",\n' "$version"
-    printf '  "min_engine": "%s",\n' "$version"
     if [ -n "$terms_version" ]; then
         printf '  "terms_version": %s,\n' "$terms_version"
     fi
@@ -292,8 +290,7 @@ esac
     first=1
     for file in "$mac_arm" "$mac_intel" "$linux" "$windows_zip" "$windows_setup" \
         "doraptim-$version-macos-arm64.pkg" "doraptim-$version-macos-x86_64.pkg" \
-        "DoRaptim-$version-macos-arm64.app.tar.gz" "DoRaptim-$version-macos-x86_64.app.tar.gz" \
-        "doraptim-extension-$version-chrome.zip"; do
+        "DoRaptim-$version-macos-arm64.app.tar.gz" "DoRaptim-$version-macos-x86_64.app.tar.gz"; do
         hash=$(awk -v file="$file" '{ name = $2; sub(/^\*/, "", name); if (name == file) print $1 }' "$sums" || true)
         [ -n "$hash" ] || continue
         size_json=
