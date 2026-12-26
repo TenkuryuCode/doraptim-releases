@@ -1,5 +1,5 @@
 {
-  "version": "0.1.3",
+  "version": "0.1.2",
   "channel": "stable",
   "notes": "macOS: an update no longer stops at \"Apple could not verify\" when the browser started the engine. Versions 0.1.1 and 0.1.2 may need the 0.1.3 installer once. macOS: after you close the DoRaptim window, clicking its Dock icon or opening the app again shows the window again. Windows: opening DoRaptim while it is already running shows the open window instead of starting a second copy.",
   "protocol": 2,
