@@ -1,20 +1,18 @@
 {
-  "version": "0.1.2",
+  "version": "0.1.3",
   "channel": "stable",
-  "notes": "DoRaptim can read public videos from more Instagram, Facebook, X, Reddit, Pinterest, Vimeo, Streamable, and Dailymotion links. If a site asks for sign-in or refuses, the page is scanned in your browser instead. You can paste a whole caption into Add link in the extension or the desktop window. DoRaptim keeps only the first web address in it. With Pro, Find videos and Find images in the extension can also list PDF, Office, CSV, EPUB, ZIP, RAR, and 7z files on the open page, up to 100 at a time. This is off until you turn on Scan PDF & documents in Settings.",
+  "notes": "macOS: an update no longer stops at \"Apple could not verify\" when the browser started the engine. Versions 0.1.1 and 0.1.2 may need the 0.1.3 installer once. macOS: after you close the DoRaptim window, clicking its Dock icon or opening the app again shows the window again. Windows: opening DoRaptim while it is already running shows the open window instead of starting a second copy.",
   "protocol": 2,
-  "min_extension": "0.1.2",
-  "min_engine": "0.1.2",
   "terms_version": 1,
   "assets": [
-    {"name": "doraptim-0.1.2-aarch64-apple-darwin.tar.gz", "url": "https://github.com/TenkuryuCode/doraptim-releases/releases/download/v0.1.2/doraptim-0.1.2-aarch64-apple-darwin.tar.gz", "sha256": "3f495ee98bd7618dcd15b360996ae64eb52d9297922e47607733ff208394968e", "size": 5634395},
-    {"name": "doraptim-0.1.2-x86_64-apple-darwin.tar.gz", "url": "https://github.com/TenkuryuCode/doraptim-releases/releases/download/v0.1.2/doraptim-0.1.2-x86_64-apple-darwin.tar.gz", "sha256": "33c39ca0116be457306f2488bb81e883be891a592d9ba4451fe19b6157609c07", "size": 6181357},
-    {"name": "doraptim-0.1.2-x86_64-unknown-linux-gnu.tar.gz", "url": "https://github.com/TenkuryuCode/doraptim-releases/releases/download/v0.1.2/doraptim-0.1.2-x86_64-unknown-linux-gnu.tar.gz", "sha256": "7eaf67a27c7bf7f07cf959c58d34bcdc18ddace587c4bd377e548fc402d7bc31", "size": 6148037},
-    {"name": "doraptim-0.1.2-x86_64-pc-windows-msvc.zip", "url": "https://github.com/TenkuryuCode/doraptim-releases/releases/download/v0.1.2/doraptim-0.1.2-x86_64-pc-windows-msvc.zip", "sha256": "bf5a3962f7690d459b1f926e64845004c132260b9a1b533201964d11a8df5b2e", "size": 6234382},
-    {"name": "doraptim-0.1.2-windows-x86_64-setup.exe", "url": "https://github.com/TenkuryuCode/doraptim-releases/releases/download/v0.1.2/doraptim-0.1.2-windows-x86_64-setup.exe", "sha256": "4a788fd1b52edfe5467e5be8b20fbe0b30aa89233af285e0bf533b509e9513ec", "size": 9615350},
-    {"name": "doraptim-0.1.2-macos-arm64.pkg", "url": "https://github.com/TenkuryuCode/doraptim-releases/releases/download/v0.1.2/doraptim-0.1.2-macos-arm64.pkg", "sha256": "0b9c1d2150d5afb3ba51cffa444d2a530986386ddee731575051f3caf1ba4515", "size": 9871904},
-    {"name": "doraptim-0.1.2-macos-x86_64.pkg", "url": "https://github.com/TenkuryuCode/doraptim-releases/releases/download/v0.1.2/doraptim-0.1.2-macos-x86_64.pkg", "sha256": "5c2e10b4ec5ae2296592ff41e7cdb98888ac8bfec6afc44f263b92494f660c71", "size": 10632256},
-    {"name": "DoRaptim-0.1.2-macos-arm64.app.tar.gz", "url": "https://github.com/TenkuryuCode/doraptim-releases/releases/download/v0.1.2/DoRaptim-0.1.2-macos-arm64.app.tar.gz", "sha256": "aeaaa1e63652039128b6c997be6402f7ba751a054c8f5b147b8c661eb1851f2e", "size": 9820160},
-    {"name": "DoRaptim-0.1.2-macos-x86_64.app.tar.gz", "url": "https://github.com/TenkuryuCode/doraptim-releases/releases/download/v0.1.2/DoRaptim-0.1.2-macos-x86_64.app.tar.gz", "sha256": "8d8cafb15984c26604288793e3de8be418bf787f0c59058b9e4beff822307940", "size": 10598400}
+    {"name": "doraptim-0.1.3-aarch64-apple-darwin.tar.gz", "url": "https://github.com/TenkuryuCode/doraptim-releases/releases/download/v0.1.3/doraptim-0.1.3-aarch64-apple-darwin.tar.gz", "sha256": "46f2a326c26976835fbe17c763bb9039d299f97607424ac2311fb60c03aa6bbe", "size": 5661987},
+    {"name": "doraptim-0.1.3-x86_64-apple-darwin.tar.gz", "url": "https://github.com/TenkuryuCode/doraptim-releases/releases/download/v0.1.3/doraptim-0.1.3-x86_64-apple-darwin.tar.gz", "sha256": "b3af7c3afdc316207b42fb89a119a95313a596bcf774cbbf029e0477f8e64b25", "size": 6210655},
+    {"name": "doraptim-0.1.3-x86_64-unknown-linux-gnu.tar.gz", "url": "https://github.com/TenkuryuCode/doraptim-releases/releases/download/v0.1.3/doraptim-0.1.3-x86_64-unknown-linux-gnu.tar.gz", "sha256": "2dcb029a9674ef72bc2b9cbdd16e07cb182ffb97a928abbd928d817198973cc4", "size": 6177000},
+    {"name": "doraptim-0.1.3-x86_64-pc-windows-msvc.zip", "url": "https://github.com/TenkuryuCode/doraptim-releases/releases/download/v0.1.3/doraptim-0.1.3-x86_64-pc-windows-msvc.zip", "sha256": "1ac6efdc3c96d806822d8dfbb400333a93c8d61e94ce956e1831d9275d938771", "size": 6261768},
+    {"name": "doraptim-0.1.3-windows-x86_64-setup.exe", "url": "https://github.com/TenkuryuCode/doraptim-releases/releases/download/v0.1.3/doraptim-0.1.3-windows-x86_64-setup.exe", "sha256": "78d217efcecd9cf6463fb7a2c7ed3a0da71781470137e6c671bc73f6d374d349", "size": 9629980},
+    {"name": "doraptim-0.1.3-macos-arm64.pkg", "url": "https://github.com/TenkuryuCode/doraptim-releases/releases/download/v0.1.3/doraptim-0.1.3-macos-arm64.pkg", "sha256": "401884d26e20b884ea7989cbc7d38de7d0213f1b951c945eb3c2289d5e8cb885", "size": 9900924},
+    {"name": "doraptim-0.1.3-macos-x86_64.pkg", "url": "https://github.com/TenkuryuCode/doraptim-releases/releases/download/v0.1.3/doraptim-0.1.3-macos-x86_64.pkg", "sha256": "c02e22642be54501793dadce6bf2ff6055825ea9a560afdd405b8ec748a5d2e6", "size": 10655776},
+    {"name": "DoRaptim-0.1.3-macos-arm64.app.tar.gz", "url": "https://github.com/TenkuryuCode/doraptim-releases/releases/download/v0.1.3/DoRaptim-0.1.3-macos-arm64.app.tar.gz", "sha256": "879b646d9bbb07e7e7772419af34c63a41e0d4f43e906324fd48aa9b4144f24b", "size": 9850880},
+    {"name": "DoRaptim-0.1.3-macos-x86_64.app.tar.gz", "url": "https://github.com/TenkuryuCode/doraptim-releases/releases/download/v0.1.3/DoRaptim-0.1.3-macos-x86_64.app.tar.gz", "sha256": "00b4917c54e644f4e07e7fcbcf19538f48fc036b37a53647245c2be7027c3c2a", "size": 10618880}
   ]
 }
